@@ -13,8 +13,6 @@ The branches represent different stages/demos:
 - `frontend-security` - Adds upon backend-security branch to implement a login portal, along with auth-based guardrails for site routing. TO BE ADDED
 - `graphQL` - Converting backend from REST to GraphQL API usage.
 
-*YOUTUBE SERIES TO FOLLOW ALONG WILL BE ADDED SOON*
-
 # TO RUN THE PROJECT FROM /main
 
 *SETUP*
